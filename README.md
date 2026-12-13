@@ -38,11 +38,13 @@ Right now I'm exploring how to integrate AI and LLMs into real applications.
 <img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="35" alt="JavaScript" />
 <img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="35 alt="Java" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="35" alt="Java" />
 <img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="35" alt="Python" />
 <img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" height="35" alt="Swift" />
+<img width="12" /> 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" height="35" alt="Dart" />
 <img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="35" alt="C" />
 <img width="12" />
@@ -53,7 +55,7 @@ Right now I'm exploring how to integrate AI and LLMs into real applications.
 
 ###
 
-<h3 align="left">🛠 Backend & Frameworks </h3>
+<h3 align="left">🛠 Backend </h3>
 
 ###
 
@@ -77,6 +79,8 @@ Right now I'm exploring how to integrate AI and LLMs into real applications.
 <img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original-wordmark.svg" height="35" alt="React Native" />
 <img width="12" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" height="35" alt="Flutter"/>
+<img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height="35" alt="Tailwind CSS" />
 </div>
 
@@ -92,11 +96,13 @@ Right now I'm exploring how to integrate AI and LLMs into real applications.
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="35" alt="MySQL" />
 <img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" height="35" alt="Firebase" />
+<img width="12" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain.svg" height="35" alt="AWS" />
 </div>
 
 ###
 
-<h3 align="left">⚙️ Tools & DevOps </h3>
+<h3 align="left">⚙️ Tools </h3>
 
 ###
 
