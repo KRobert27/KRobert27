@@ -1,5 +1,5 @@
 <h3 align="center">👋 Hey there, I’m Róbert Kovács</h3>
-<p align="center">Software Engineer | Full-Stack Web & Mobile Developer</p>
+<p align="center">Full-Stack Developer</p>
 
 <p align="center">
 Computer Science graduate and current Master’s student in <b>Enterprise Software Design & Development</b><br>
@@ -7,9 +7,9 @@ at <b>Babeș-Bolyai University</b>.
 </p>
 
 <p align="center" >
-Passionate about building <b>scalable, maintainable, and well-structured software systems</b>.<br>
-Focused on clean architecture, practical problem-solving, and delivering real-world impact through high-quality code.<br>
-Driven by curiosity and continuous learning, exploring enterprise systems, modern web/mobile frameworks, and emerging AI technologies.
+I build full-stack web and mobile applications with a focus on <b>clean architecture and maintainable, well-structured code</b>.<br>
+What I enjoy most is solving practical problems, working as part of a team and writing code that's easy for others to understand and build on.<br>
+Right now I'm exploring how to integrate AI and LLMs into real applications.
 </p>
 
 ###
@@ -112,7 +112,7 @@ Driven by curiosity and continuous learning, exploring enterprise systems, moder
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" height="35" alt="Selenium" />
 </div>
 
-## 🚀 Current Focus
-- Building scalable web & mobile applications  
-- Expanding expertise in AI & LLM technologies
+## 🚀 Currently
+- Exploring AI and LLM integrations in web and mobile apps
+- Open to software development opportunities
 
